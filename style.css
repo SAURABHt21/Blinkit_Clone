@@ -3,7 +3,9 @@
     padding: 0px;
     font-family: sans-serif;
     box-sizing: border-box;
+    text-decoration: none;
 }
+/* HEADER SYLING*/
 header{
     display: flex;
     border-top: 1px solid grey;
@@ -29,6 +31,7 @@ header{
 .headerAddress p {
     font-size: 14px;
 }
+/*SEARCH BOX STYLING*/
 .searchBox{
     flex-grow: 1;
     display: flex;
@@ -50,6 +53,7 @@ header{
 .searchBox input :focus{
     outline: none;
 }
+/* HEADER BUTTON STYLING*/
 .headerBtn{
     margin-right: 40px;
     gap: 50px;
@@ -66,4 +70,219 @@ header{
     background-color: rgb(12, 131, 31);
     border-radius: 5px;
     font-weight: bold;
+}
+/* BANNER SECTION STYLING */
+.bannerSection{
+    margin: 0px auto;
+    max-width: 1280px;
+}
+.bannerSection img{
+    width: 100%;
+}
+.orderBanner{
+    display: flex;
+    max-width: 1280px;
+    margin: auto;
+}
+.orderBannerItem{
+    flex-basis: 27%;
+    margin: 1%;
+}
+.orderBannerItem img{
+    width: 100%;
+}
+/* CATEGORY SECTION STYLING */
+.categorySection{
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+.categoryItem{
+    flex-basis: 10%;
+}
+.categoryItem img{
+    width: 100%;
+}
+
+/* PRODUCT SECTION STYLING*/
+
+.productSection{
+    max-width: 1280px;
+    margin: auto;
+    padding: 30px 0px 0px 0px;
+}
+.headingRow{
+    width: 100%;
+    justify-content: space-between;
+    display: flex;
+}
+.headingRow h2{
+    font-size: 22px;
+}
+.headingRow a{
+    color: green;
+    font-size: 18px;
+}
+.productRow{
+    margin: 30px 0px 0px 0px;
+    width: 100%;
+    display: flex;
+    gap: 2%;
+    flex-wrap: wrap;
+}
+.productItem{
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px 2px #ccc;
+    flex-basis: 15%;
+}
+/* PRODUCT IMG STYLING */
+.productImg{
+    text-align: center;
+    padding: 10px;
+}
+.productImg p{
+    background-color: #f8f8f8;
+    display: flex;
+    width: 60%;
+    gap: 5px;
+    padding: 2px;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    text-align: left;
+}
+.productContent{
+    padding: 15px;
+    padding-top: 0px;
+
+}
+.productContent h3{
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+.productContent p{
+    font-size: 14px;
+    color: #848080;
+}
+.btn-price-outer{
+    display: flex;
+    margin-top: 15px;
+    justify-content: space-between;
+    align-items: center;
+}
+.btn-price-outer button{
+    border: 1px solid #328839;
+    padding: 5px 15px;
+    background-color: #f7fff9;
+    border-radius: 10px;
+}
+/* FOOTER PART SYLING */
+footer{
+    padding: 40px 0px 0px 0px;
+}
+
+.footer-mid{
+    margin: auto;
+    max-width: 1280px;
+}
+
+.footer-mid-row1{
+    display: flex;
+    width: 100%;
+    gap :40px;
+}
+
+.footer-mid-row1-left{
+    flex-basis: 30%;
+}
+
+.footer-mid-row1-left h3{
+    margin-bottom: 20px;
+}
+
+
+.useful-links{
+    display: flex;
+}
+.useful-links ul{
+    flex-basis: 33%;
+    list-style: none;
+}
+
+.useful-links ul li a{
+    font-size: 14px;
+    display: block;
+    color: rgb(102, 102, 102);
+    margin-bottom: 15px;
+}
+
+.footer-mid-row1-right{
+    flex-basis: 70%;
+}
+
+.CategoriesHeadingRow{
+     display: flex;
+     margin-bottom: 20px;
+     gap: 15px;
+     align-items: center;
+}
+
+.Footer-links-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    margin-top: 40px;
+}
+
+.Footer-links-list li{
+    flex-basis: 30%;
+}
+
+.Footer-links-list li a{
+    font-size: 14px;
+    display: block;
+    color: rgb(102, 102, 102);
+    margin-bottom: 7px;
+}
+.footer-mid-row3 p{
+    padding: 20px 0px;
+    font-size: 14px;
+    line-height: 20px;
+    color: rgb(102, 102, 102);
+}
+.footer-mid-row2{
+    background-color: #fcfcfc;
+    display: flex;
+    width: 100%;
+    padding: 20px 0px;
+    text-align: center;
+}
+
+.footer-mid-row2 p{
+    flex-basis: 40%;
+    font-size: 14px;
+    text-align: center;
+}
+
+.appIcons{
+    flex-basis: 30%;
+    align-items: center;
+    display: flex;
+    gap: 30px;
+}
+.sLinks{
+    display: flex;
+    gap: 15px;
+}
+.sLinks i{
+    width: 40px;
+    height: 40px;
+    color: white;
+    background-color: #1f1f1f;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }

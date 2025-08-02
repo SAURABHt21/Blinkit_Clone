@@ -20,4 +20,52 @@
     .searchBox button{
         padding: 10px;
     }
+    .headerBtn{
+        position: fixed;
+        width: 100%;
+        margin-right: 0;
+        justify-content: center;
+        bottom: 0px;
+        background-color: white;
+    }
+    .bannerSection{
+        display: none;
+    }
+    .orderBanner{
+        padding: 10px;
+        flex-direction: column;
+    }
+    .categoryItem{
+        flex-basis: 25%;
+    }
+    .productSection{
+        padding: 30px 10px;
+    }
+
+    .productItem{
+        flex-basis: 49%;
+    }
+
+
+    footer{
+        padding-top: 0px;
+    }
+
+    .footer-mid-row1{
+        padding: 10px;
+        flex-direction: column;
+    }
+    .Footer-links-list li{
+    flex-basis: 48%;
+    }
+
+    .footer-mid-row3{
+        padding: 0px 10px;
+    }
+
+    .footer-mid-row2{
+        flex-direction: column;
+        gap: 20px;
+    }
+
 }
